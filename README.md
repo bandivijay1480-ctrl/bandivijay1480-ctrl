@@ -1,3 +1,5 @@
+![GitHub Banner](github-banner.png)
+
 Hi, I'm Vijay 👋
 
 # Java Full Stack Developer
